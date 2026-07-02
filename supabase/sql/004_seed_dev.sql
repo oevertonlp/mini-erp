@@ -1,0 +1,21 @@
+-- Mini ERP - 004 - Seed de desenvolvimento (OPCIONAL)
+-- NAO rode isso em producao. So funciona depois que voce ja criou um
+-- usuario/empresa pelo app (via tela de cadastro), pois materiais e
+-- produtos precisam de um empresa_id valido.
+--
+-- Troque 'SEU-EMPRESA-ID-AQUI' pelo id da sua empresa
+-- (select id from empresas;) antes de rodar.
+
+-- exemplo:
+-- insert into materiais (empresa_id, nome, unidade, saldo_atual, estoque_minimo) values
+--   ('SEU-EMPRESA-ID-AQUI', 'Farinha de trigo', 'kg', 50, 10),
+--   ('SEU-EMPRESA-ID-AQUI', 'Acucar', 'kg', 20, 5),
+--   ('SEU-EMPRESA-ID-AQUI', 'Embalagem', 'un', 200, 50);
+--
+-- insert into produtos (empresa_id, nome) values
+--   ('SEU-EMPRESA-ID-AQUI', 'Bolo de fuba');
+--
+-- insert into ficha_tecnica (produto_id, material_id, quantidade_por_unidade)
+-- select p.id, m.id, 0.3
+-- from produtos p, materiais m
+-- where p.nome = 'Bolo de fuba' and m.nome = 'Farinha de trigo';

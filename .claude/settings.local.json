@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc -t markdown \"C:\\\\Users\\\\evert\\\\OneDrive\\\\Desktop\\\\Mini ERP\\\\Especificacao_MVP_MiniERP.docx\")",
+      "PowerShell(pandoc -t markdown \"C:\\\\Users\\\\evert\\\\OneDrive\\\\Desktop\\\\Mini ERP\\\\Especificacao_MVP_MiniERP.docx\")"
+    ]
+  }
+}
